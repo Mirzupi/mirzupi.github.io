@@ -1,0 +1,101 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("fontit/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+/* Sivun värit: vaihda ne tästä */
+:root {
+  --tausta: #ffffff;
+  --teksti: #14282b;
+  --himmea: #4b6063;
+  --korostus: #0b5a5e;
+  --pinta: #e3eeed;
+  --tayta: #ffe666;
+  --reuna: clamp(1.25rem, 5vw, 4.5rem);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--tausta);
+  color: var(--teksti);
+  font: 400 1.125rem/1.6 "Bricolage Grotesque", system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, p, dl, dd { margin: 0; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a:focus-visible { outline: 3px solid var(--korostus); outline-offset: 4px; }
+
+/* Täytettävä kohta */
+.tayta {
+  background: var(--tayta);
+  color: #14282b;
+  padding: 0 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.ohita { position: absolute; left: -999px; }
+.ohita:focus { left: 1rem; top: 1rem; background: var(--tausta); padding: 0.5rem 1rem; z-index: 1; }
+
+.ylapalkki {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 1.5rem var(--reuna);
+}
+.nimi { font-weight: 700; text-decoration: none; }
+.ylapalkki nav { display: flex; gap: 1.5rem; }
+
+.esittely { padding: clamp(3rem, 9vw, 7.5rem) var(--reuna); }
+.esittely h1 {
+  max-width: 17ch;
+  font-size: clamp(2.4rem, 6.5vw, 5rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+.esittely p { max-width: 36em; margin-top: 1.75rem; font-size: 1.25rem; }
+
+.tyot { padding: 0 var(--reuna) clamp(4rem, 9vw, 7rem); }
+h2 { font-size: 1.75rem; font-weight: 700; }
+
+.tyo {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: center;
+  margin-top: 2rem;
+}
+.tyo + .tyo { margin-top: clamp(3rem, 7vw, 5.5rem); }
+.kuva { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.kuva-puuttuu { display: grid; place-items: center; background: var(--pinta); }
+
+.tiedot h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); font-weight: 700; }
+.tiedot p { margin-top: 0.9rem; }
+.tiedot dl { margin-top: 1.4rem; }
+.tiedot dt { color: var(--himmea); font-size: 1rem; }
+.tiedot dd + dt { margin-top: 0.8rem; }
+
+.yhteys {
+  padding: clamp(3rem, 7vw, 5.5rem) var(--reuna);
+  background: var(--korostus);
+  color: #ffffff;
+}
+.yhteys p { max-width: 30em; margin-top: 1.25rem; font-size: 1.35rem; }
+.yhteys a:focus-visible { outline-color: #ffffff; }
+
+@media (max-width: 46rem) {
+  .tyo { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
