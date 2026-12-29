@@ -38,11 +38,10 @@ a:focus-visible { outline: 3px solid var(--korostus); outline-offset: 4px; }
 .ylapalkki {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 0.5rem 2rem;
   padding: 1.5rem var(--reuna);
 }
-.nimi { font-weight: 700; text-decoration: none; }
 .ylapalkki nav { display: flex; gap: 1.5rem; }
 
 .profiilikuva { display: block; width: clamp(7.5rem, 12vw, 10rem); height: auto; grid-area: 2 / 1; align-self: end; }
