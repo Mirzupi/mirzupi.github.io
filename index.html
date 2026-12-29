@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mirzu | Data ja tekoäly</title>
+  <meta name="description" content="Mirzun portfolio: data-analytiikan ja tekoälyn työnäytteitä">
+  <link rel="stylesheet" href="tyylit.css">
+</head>
+<body>
+  <a class="ohita" href="#sisalto">Siirry sisältöön</a>
+
+  <header class="ylapalkki">
+    <a class="nimi" href="#sisalto">Mirzu</a>
+    <nav aria-label="Sivun osiot">
+      <a href="#tyot">Työnäytteet</a>
+      <a href="#yhteys">Yhteystiedot</a>
+    </nav>
+  </header>
+
+  <main id="sisalto">
+
+    <!-- ESITTELY -->
+    <section class="esittely">
+      <h1>Haen työtä datan ja tekoälyn parista</h1>
+      <p>Olen Mirzu, datan ja tekoälyn insinööriopiskelija. Aiemmalta koulutukseltani olen taloushallinnon tradenomi. Minua kiinnostavat erityisesti data-analytiikan tehtävät.</p>
+    </section>
+
+    <!-- TYÖNÄYTTEET: kopioi article-osa, kun haluat lisätä työn, ja laita sen kuva kuvat-kansioon -->
+    <section id="tyot" class="tyot">
+      <h2>Työnäytteet</h2>
+
+      <article class="tyo">
+        <img class="kuva" src="kuvat/kosmetiikkaseula.png" width="1485" height="990"
+             alt="Kosmetiikkaseulan analyysi raskausprofiililla: 78 pistettä, arvio kohtuullinen ja varoitus retinolista">
+        <div class="tiedot">
+          <h3>Kosmetiikkaseula</h3>
+          <p>Verkkosovellus, joka lukee kosmetiikkatuotteen ainesosaluettelon ja kertoo selkokielellä, sopiiko tuote esimerkiksi allergikolle tai raskaana olevalle.</p>
+          <dl>
+            <dt>Oma osuuteni</dt>
+            <dd>Suunnittelin sovelluksen omaan tarpeeseeni. Idea, vaatimukset, testaus ja aineiston valinta ovat minun. Toteutuksessa käytin Claude Codea ja Lovablea.</dd>
+            <dt>Lopputulos</dt>
+            <dd>Kun tietoja täydennettiin EU:n ainesosaluetteloista, tunnistettujen ainesosamerkintöjen osuus nousi 61 prosentista 87 prosenttiin. Mittauksessa oli 412 testituotetta.</dd>
+            <dt>Tekniikka</dt>
+            <dd>React, TypeScript ja Python</dd>
+          </dl>
+          <p class="linkit">
+            <a href="https://kosmetiikkaseula.vercel.app">Kokeile sovellusta</a>
+            <a href="https://github.com/Mirzupi/BeautyAnalyzer">Katso koodi</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- YHTEYSTIEDOT: sivu on julkinen, joten lisää vain tiedot, jotka kaikki saavat nähdä -->
+    <section id="yhteys" class="yhteys">
+      <h2>Yhteystiedot</h2>
+      <p>Minut tavoittaa parhaiten <a href="https://www.linkedin.com/in/mirva-k-465761104">LinkedInissä</a>.</p>
+    </section>
+
+  </main>
+</body>
+</html>
