@@ -45,10 +45,10 @@ a:focus-visible { outline: 3px solid var(--korostus); outline-offset: 4px; }
 .nimi { font-weight: 700; text-decoration: none; }
 .ylapalkki nav { display: flex; gap: 1.5rem; }
 
-.profiilikuva { display: block; width: clamp(7.5rem, 12vw, 10rem); height: auto; margin-bottom: 2rem; }
+.profiilikuva { display: block; width: clamp(7.5rem, 12vw, 10rem); height: auto; grid-area: 2 / 1; align-self: end; }
 .esittely h1 {
   max-width: 17ch;
-  font-size: clamp(2.4rem, 4.7vw, 5rem);
+  font-size: clamp(2.4rem, 6.5vw, 5rem);
   font-weight: 700;
   letter-spacing: -0.025em;
 }
@@ -65,8 +65,9 @@ a:focus-visible { outline: 3px solid var(--korostus); outline-offset: 4px; }
 .palstat h3 { margin-top: 1.5rem; font-size: 1.125rem; font-weight: 700; }
 .palstat h3 + p { margin-top: 0.35rem; }
 .palstat .yhteenveto { margin-top: 1.75rem; }
-.kaavio { display: block; grid-area: 1 / 2; align-self: end; }
-.profiili, .osaaminen { margin-top: 2.5rem; }
+.kaavio { display: block; grid-area: 2 / 2; align-self: end; }
+.esittely { grid-column: 1 / -1; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.profiili, .osaaminen { margin-top: 1.75rem; }
 
 .tyot { padding: 0 var(--reuna) clamp(4rem, 9vw, 7rem); }
 h2 { font-size: 1.75rem; font-weight: 700; }
@@ -99,8 +100,8 @@ img.kuva { height: auto; border: 1px solid var(--pinta); }
 
 @media (max-width: 46rem) {
   .tyo, .palstat { grid-template-columns: 1fr; }
-  .kaavio { grid-area: auto; margin-top: 3rem; }
-  .osaaminen { margin-top: 1.5rem; }
+  .profiilikuva, .kaavio { grid-area: auto; }
+  .kaavio { margin-top: 3rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
