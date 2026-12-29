@@ -42,7 +42,7 @@ a:focus-visible { outline: 3px solid var(--korostus); outline-offset: 4px; }
   gap: 0.5rem 2rem;
   padding: 1.5rem var(--reuna);
 }
-.ylapalkki nav { display: flex; gap: 1.5rem; }
+.ylapalkki nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
 
 .profiilikuva { display: block; width: clamp(7.5rem, 12vw, 10rem); height: auto; grid-area: 2 / 1; align-self: end; }
 .esittely h1 {
@@ -67,6 +67,17 @@ a:focus-visible { outline: 3px solid var(--korostus); outline-offset: 4px; }
 .kaavio { display: block; grid-area: 2 / 2; align-self: end; }
 .esittely { grid-column: 1 / -1; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
 .profiili, .osaaminen { margin-top: 1.75rem; }
+
+.opinnot { padding: 0 var(--reuna) clamp(4rem, 8vw, 6.5rem); }
+.opinnot > p { max-width: 38em; margin-top: 1.25rem; }
+.taidot {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 2rem clamp(2rem, 4vw, 4rem);
+  margin: 2rem 0;
+}
+.taidot h3 { font-size: 1.125rem; font-weight: 700; }
+.taidot p { margin-top: 0.35rem; }
 
 .tyot { padding: 0 var(--reuna) clamp(4rem, 9vw, 7rem); }
 h2 { font-size: 1.75rem; font-weight: 700; }
