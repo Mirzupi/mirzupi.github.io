@@ -2,7 +2,7 @@
 
 Julkinen portfoliosivu: https://mirzupi.github.io
 
-- `index.html`: sivun tekstit. Keltaisella näkyvät kohdat ovat vielä täyttämättä.
+- `index.html`: sivun tekstit.
 - `tyylit.css`: värit ja ulkoasu.
 - `kuvat/`: työnäytteiden kuvat.
 - `fontit/`: sivun kirjasin (Bricolage Grotesque, avoin lisenssi).

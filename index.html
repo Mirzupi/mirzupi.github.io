@@ -3,17 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio</title>
-  <meta name="description" content="Portfolio ja työnäytteet">
+  <title>Mirzu | Data ja tekoäly</title>
+  <meta name="description" content="Mirzun portfolio: data-analytiikan ja tekoälyn työnäytteitä">
   <link rel="stylesheet" href="tyylit.css">
 </head>
 <body>
-  <!-- Keltaiset kohdat (class="tayta") ovat täytettäviä.
-       Kun kirjoitat oikean tekstin, poista myös <span class="tayta"> ja </span> sen ympäriltä. -->
   <a class="ohita" href="#sisalto">Siirry sisältöön</a>
 
   <header class="ylapalkki">
-    <a class="nimi" href="#sisalto"><span class="tayta">Oma nimi</span></a>
+    <a class="nimi" href="#sisalto">Mirzu</a>
     <nav aria-label="Sivun osiot">
       <a href="#tyot">Työnäytteet</a>
       <a href="#yhteys">Yhteystiedot</a>
@@ -24,11 +22,11 @@
 
     <!-- ESITTELY -->
     <section class="esittely">
-      <h1><span class="tayta">Yksi lause: mitä teet ja kenelle</span></h1>
-      <p><span class="tayta">Kaksi tai kolme lausetta: taustasi, vahvuutesi ja millaista työtä haet.</span></p>
+      <h1>Haen työtä datan ja tekoälyn parista</h1>
+      <p>Olen Mirzu, datan ja tekoälyn insinööriopiskelija. Aiemmalta koulutukseltani olen taloushallinnon tradenomi. Minua kiinnostavat erityisesti data-analytiikan tehtävät.</p>
     </section>
 
-    <!-- TYÖNÄYTTEET: kopioi yksi <article>…</article>, kun haluat lisätä työn -->
+    <!-- TYÖNÄYTTEET: kopioi article-osa, kun haluat lisätä työn, ja laita sen kuva kuvat-kansioon -->
     <section id="tyot" class="tyot">
       <h2>Työnäytteet</h2>
 
@@ -40,7 +38,7 @@
           <p>Verkkosovellus, joka lukee kosmetiikkatuotteen ainesosaluettelon ja kertoo selkokielellä, sopiiko tuote esimerkiksi allergikolle tai raskaana olevalle.</p>
           <dl>
             <dt>Oma osuuteni</dt>
-            <dd>Oma projekti. <span class="tayta">Mitä teit itse ja mitä työkaluja käytit</span></dd>
+            <dd>Suunnittelin sovelluksen omaan tarpeeseeni. Idea, vaatimukset, testaus ja aineiston valinta ovat minun. Toteutuksessa käytin Claude Codea ja Lovablea.</dd>
             <dt>Lopputulos</dt>
             <dd>Kun tietoja täydennettiin EU:n ainesosaluetteloista, tunnistettujen ainesosamerkintöjen osuus nousi 61 prosentista 87 prosenttiin. Mittauksessa oli 412 testituotetta.</dd>
             <dt>Tekniikka</dt>
@@ -50,22 +48,6 @@
             <a href="https://kosmetiikkaseula.vercel.app">Kokeile sovellusta</a>
             <a href="https://github.com/Mirzupi/BeautyAnalyzer">Katso koodi</a>
           </p>
-        </div>
-      </article>
-
-      <article class="tyo">
-        <!-- Kuva: laita tiedosto kuvat-kansioon ja korvaa alla oleva div tällä:
-             <img class="kuva" src="kuvat/tiedosto.jpg" alt="Mitä kuvassa näkyy"> -->
-        <div class="kuva kuva-puuttuu"><span class="tayta">Kuva työstä</span></div>
-        <div class="tiedot">
-          <h3><span class="tayta">Toisen työn nimi</span></h3>
-          <p><span class="tayta">Mikä työ oli ja mihin tarpeeseen se tehtiin</span></p>
-          <dl>
-            <dt>Oma osuuteni</dt>
-            <dd><span class="tayta">Mitä teit itse</span></dd>
-            <dt>Lopputulos</dt>
-            <dd><span class="tayta">Mitä työstä seurasi</span></dd>
-          </dl>
         </div>
       </article>
     </section>
