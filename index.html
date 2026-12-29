@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mirva | Data ja tekoäly</title>
   <meta name="description" content="Mirvan portfolio: data-analytiikan ja tekoälyn työnäytteitä">
-  <link rel="stylesheet" href="tyylit.css">
+  <!-- Kasvata v-numeroa, kun muutat tyylejä: silloin selaimet hakevat uuden version -->
+  <link rel="stylesheet" href="tyylit.css?v=7">
 </head>
 <body>
   <a class="ohita" href="#sisalto">Siirry sisältöön</a>
@@ -34,30 +35,29 @@
         <p>Insinööriopiskelija (AMK, ICT Data &amp; AI) ja tradenomi (BBA, Financial Management). Yhdistän datan, tekoälyn ja ohjelmistokehityksen talous- ja julkishallintotaustaani: olen työskennellyt Verohallinnossa säännellyssä ympäristössä, jossa tietojen oikeellisuus ja jäljitettävyys olivat lakisääteisiä vaatimuksia.</p>
         <p>Olen toiminut Scrum Product Ownerina kolmessa data-, AI- ja ohjelmistoprojektissa, joista viimeisimmässä myös kehittäjänä (React-frontti ja Flask-API): vaatimusmäärittely, priorisointi ja linkkinä asiakkaan ja kehitystiimin välillä. Työkaluina SQL, Python, Power BI ja medallion-arkkitehtuuri.</p>
       </div>
-      <svg class="kaavio" viewBox="24 5 292 268" role="img" aria-labelledby="kaavio-otsikko kaavio-kuvaus">
-        <title id="kaavio-otsikko">Osaamiseni kiteytettynä</title>
-        <desc id="kaavio-kuvaus">Kolme osin päällekkäistä ympyrää. Liiketoiminta: taloushallinto, liiketoimintamallit ja prosessit. Teknologia: tekoäly, ohjelmointi, data ja automaatio. Ihmiset: asiakaspalvelu, palvelumuotoilu ja fasilitointi. Keskellä kilpailuetuni: Digital Transformation.</desc>
-        <circle cx="113" cy="94" r="87" fill="#6995cd" fill-opacity=".18" stroke="#6995cd"/>
-        <circle cx="227" cy="94" r="87" fill="#59a88c" fill-opacity=".18" stroke="#59a88c"/>
-        <circle cx="170" cy="184" r="87" fill="#d9a353" fill-opacity=".18" stroke="#d9a353"/>
-        <g fill="currentColor" text-anchor="middle" font-size="11.5">
-          <text x="92" y="47" font-size="14" font-weight="700">Liiketoiminta</text>
-          <text x="86" y="66">Taloushallinto</text>
-          <text x="84" y="81">Liiketoimintamallit</text>
-          <text x="80" y="96">Prosessit</text>
-          <text x="248" y="47" font-size="14" font-weight="700">Teknologia</text>
-          <text x="254" y="66">Tekoäly</text>
-          <text x="257" y="81">Ohjelmointi</text>
-          <text x="256" y="96">Data ja automaatio</text>
-          <text x="170" y="122" font-size="12" font-weight="700">Kilpailuetuni</text>
-          <text x="170" y="136">Digital</text>
-          <text x="170" y="149">Transformation</text>
-          <text x="170" y="204" font-size="14" font-weight="700">Ihmiset</text>
-          <text x="170" y="222">Asiakaspalvelu</text>
-          <text x="170" y="237">Palvelumuotoilu</text>
-          <text x="170" y="252">Fasilitointi</text>
-        </g>
-      </svg>
+      <div class="osaaminen">
+        <svg class="kaavio" width="200" height="184" style="width:200px;height:184px" viewBox="24 5 292 268" role="img" aria-label="Kolme osin päällekkäistä ympyrää: liiketoiminta, teknologia ja ihmiset. Keskellä on kilpailuetuni.">
+          <circle cx="113" cy="94" r="87" fill="#6995cd" fill-opacity=".18" stroke="#6995cd"/>
+          <circle cx="227" cy="94" r="87" fill="#59a88c" fill-opacity=".18" stroke="#59a88c"/>
+          <circle cx="170" cy="184" r="87" fill="#d9a353" fill-opacity=".18" stroke="#d9a353"/>
+          <g fill="currentColor" text-anchor="middle" font-size="17.5" font-weight="600">
+            <text x="84" y="80">Liiketoiminta</text>
+            <text x="258" y="80">Teknologia</text>
+            <text x="170" y="136">Kilpailuetuni</text>
+            <text x="170" y="222">Ihmiset</text>
+          </g>
+        </svg>
+        <dl>
+          <dt>Liiketoiminta</dt>
+          <dd>Taloushallinto, liiketoimintamallit, prosessit</dd>
+          <dt>Teknologia</dt>
+          <dd>Tekoäly, ohjelmointi, data ja automaatio</dd>
+          <dt>Ihmiset</dt>
+          <dd>Asiakaspalvelu, palvelumuotoilu, fasilitointi</dd>
+          <dt>Kilpailuetuni</dt>
+          <dd>Digital Transformation</dd>
+        </dl>
+      </div>
     </section>
 
     <!-- TYÖNÄYTTEET: kopioi article-osa, kun haluat lisätä työn, ja laita sen kuva kuvat-kansioon -->

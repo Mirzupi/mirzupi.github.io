@@ -63,7 +63,11 @@ a:focus-visible { outline: 3px solid var(--korostus); outline-offset: 4px; }
   padding: 0 var(--reuna) clamp(4rem, 9vw, 7rem);
 }
 .profiili p { max-width: 36em; margin-top: 1.25rem; }
-.kaavio { display: block; width: 100%; max-width: 18.75rem; height: auto; }
+.osaaminen { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; }
+.kaavio { flex: none; }
+.osaaminen dl { flex: 1 1 12rem; font-size: 1rem; line-height: 1.45; }
+.osaaminen dt { font-weight: 600; }
+.osaaminen dd + dt { margin-top: 0.6rem; }
 
 .tyot { padding: 0 var(--reuna) clamp(4rem, 9vw, 7rem); }
 h2 { font-size: 1.75rem; font-weight: 700; }
