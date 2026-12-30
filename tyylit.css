@@ -161,7 +161,7 @@ img.kuva, video.kuva { height: auto; border: 1px solid var(--pinta); }
 .tapaus section a { color: var(--korostus); }
 
 /* Pylväskuviot: pituus tulee --osuus-arvosta */
-.paneelit, .kuvio { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 2rem 3rem; }
+.paneelit { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 2rem 3rem; }
 .paneelit { max-width: 72rem; margin: 2rem 0; }
 .pylvaat h3 { font-size: 1.05rem; font-weight: 700; }
 .pylvaat ul { margin: 0.7rem 0 0; padding: 0; list-style: none; }
