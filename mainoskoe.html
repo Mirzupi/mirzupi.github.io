@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toiko mainos lisää ostoja? | Mirva</title>
+  <meta name="description" content="Työnäyte: mainoskokeen analyysi ja laskuri, joka kertoo, paljonko mainonta saa maksaa">
+  <link rel="stylesheet" href="tyylit.css?v=24">
+</head>
+<body>
+  <a class="ohita" href="#sisalto">Siirry sisältöön</a>
+  <header class="ylapalkki">
+    <nav aria-label="Sivuston osiot"><a href="./#tyot">Takaisin työnäytteisiin</a></nav>
+  </header>
+  <main id="sisalto" class="tapaus">
+    <section>
+      <h1>Mainos toi noin 4&nbsp;300 ostajaa, ei 14&nbsp;400</h1>
+      <p class="ingressi">Moni mainoksen nähnyt olisi ostanut ilman sitäkin. Kuinka paljon mainos toi lisää, ja paljonko se saa maksaa?</p>
+      <dl class="tiivis">
+        <dt>Mitä tehtiin</dt>
+        <dd>588&nbsp;101 käyttäjän mainoskokeesta laskettiin, kuinka moni osti mainoksen ansiosta. Tuloksesta tehtiin laskuri mainosbudjetin suunnitteluun.</dd>
+        <dt>Miksi</dt>
+        <dd>Jos kaikki mainoksen nähneet ostajat lasketaan mainoksen ansioksi, sen hyöty näyttää liian suurelta ja mainonnasta maksetaan liikaa.</dd>
+        <dt>Tulokset</dt>
+        <dd>Mainoksen nähneistä osti 2,55 % ja vertailuryhmästä 1,79 %. Mainoksen nähneistä ostajista siis noin 30 % osti sen ansiosta. Tuhat mainosnäyttöä toi noin 0,31 lisäostoa.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Vertailuryhmä paljastaa mainoksen hyödyn</h2>
+      <p>564&nbsp;577 käyttäjää näki mainoksen. 23&nbsp;524 käyttäjää näki samassa paikassa yleishyödyllisen tiedotteen, joten heidän ostonsa kertovat, mitä olisi tapahtunut ilman mainosta.</p>
+      <div class="paneelit">
+<div class="pylvaat">
+<h3>Osti tuotteen</h3>
+<ul>
+<li><span>Näki mainoksen</span><i style="--osuus:85%"></i><b>2,55 %</b></li>
+<li class=vertailu><span>Näki tiedotteen</span><i style="--osuus:59.5%"></i><b>1,79 %</b></li>
+</ul>
+</div>
+<div class="pylvaat">
+<h3>Mainoksen nähneet ostajat</h3>
+<ul>
+<li><span>Osti mainoksen ansiosta</span><i style="--osuus:30%"></i><b>30 %</b></li>
+<li class=vertailu><span>Olisi ostanut muutenkin</span><i style="--osuus:70%"></i><b>70 %</b></li>
+</ul>
+</div>
+      </div>
+      <p>Ero on 0,77 prosenttiyksikköä, ja sen 95 prosentin luottamusväli on 0,60–0,94. Sattuma ei selitä sitä.</p>
+    </section>
+
+    <section>
+      <h2>Kokeile: paljonko mainos saa maksaa?</h2>
+      <p>Lisäostot tulevat kokeesta. Hinta ja kate ovat esimerkkejä, joita voit muuttaa.</p>
+      <form class="laskuri" onsubmit="return false">
+        <div class="syotteet">
+          <label for="naytot">Mainosnäyttöjä <output id="naytotArvo"></output></label>
+          <input id="naytot" type="range" min="100000" max="5000000" step="100000" value="1000000">
+          <label for="hinta">Tuhannen näytön hinta <output id="hintaArvo"></output></label>
+          <input id="hinta" type="range" min="1" max="40" step="0.5" value="8">
+          <label for="kate">Kate yhdestä ostosta <output id="kateArvo"></output></label>
+          <input id="kate" type="range" min="5" max="200" step="5" value="40">
+        </div>
+        <div class="tulos" aria-live="polite">
+          <p class="paatos" id="paatos"></p>
+          <dl>
+            <div><dt>Mainonnan hinta</dt><dd id="kulu"></dd></div>
+            <div><dt>Lisäostoja</dt><dd id="lisa"></dd></div>
+            <div><dt>Kate lisäostoista</dt><dd id="tuotto"></dd></div>
+            <div><dt>Tuhat näyttöä saa maksaa enintään</dt><dd id="raja"></dd></div>
+          </dl>
+          <p class="huomio" id="harha"></p>
+        </div>
+      </form>
+      <p class="huomio">Suluissa on 95 prosentin luottamusväli. Laskuri olettaa, että ihmiset näkevät mainoksen yhtä usein kuin kokeessa, keskimäärin 25 kertaa.</p>
+    </section>
+
+    <section>
+      <h2>Ero näkyi vasta yli 20 mainoksen jälkeen</h2>
+      <p>Käyttäjät jaettiin sen mukaan, montako mainosta tai tiedotetta he näkivät. Enintään 20 kertaa nähneillä ryhmien välillä ei ollut selvää eroa.</p>
+      <div class="paneelit">
+<div class="pylvaat">
+<h3>Osti, näki mainoksen</h3>
+<ul>
+<li><span>1–5 mainosta</span><i style="--osuus:1.2%"></i><b>0,2 %</b></li>
+<li><span>6–10</span><i style="--osuus:2.5%"></i><b>0,5 %</b></li>
+<li><span>11–20</span><i style="--osuus:4.2%"></i><b>0,8 %</b></li>
+<li><span>21–50</span><i style="--osuus:14.6%"></i><b>2,9 %</b></li>
+<li><span>51–100</span><i style="--osuus:58.2%"></i><b>11,6 %</b></li>
+<li><span>yli 100</span><i style="--osuus:85.7%"></i><b>17,1 %</b></li>
+</ul>
+</div>
+<div class="pylvaat">
+<h3>Osti, näki tiedotteen</h3>
+<ul>
+<li class=vertailu><span>1–5 mainosta</span><i style="--osuus:1.4%"></i><b>0,3 %</b></li>
+<li class=vertailu><span>6–10</span><i style="--osuus:3.4%"></i><b>0,7 %</b></li>
+<li class=vertailu><span>11–20</span><i style="--osuus:4.1%"></i><b>0,8 %</b></li>
+<li class=vertailu><span>21–50</span><i style="--osuus:10.9%"></i><b>2,2 %</b></li>
+<li class=vertailu><span>51–100</span><i style="--osuus:28.8%"></i><b>5,8 %</b></li>
+<li class=vertailu><span>yli 100</span><i style="--osuus:59.4%"></i><b>11,9 %</b></li>
+</ul>
+</div>
+      </div>
+      <p class="huomio">Tämä ei todista, että mainosta kannattaa toistaa. Paljon mainoksia näkevät ovat luultavasti paljon verkossa, ja he ostavat enemmän myös ilman mainosta, kuten tiedotteen nähneistä huomaa.</p>
+    </section>
+
+    <section>
+      <h2>Mitä tästä seuraa markkinoinnille</h2>
+      <p><strong>Pidä aina vertailuryhmä.</strong> Ilman sitä tämän mainoksen hyöty olisi arvioitu yli kolminkertaiseksi.</p>
+      <p><strong>Päätä hintakatto ennen ostamista.</strong> Laskurin raja kertoo, milloin mainos alkaa tuottaa tappiota.</p>
+      <p><strong>Testaa toistojen määrä erikseen.</strong> Arvo käyttäjille eri enimmäismäärä mainoksia, niin selviää, montako kertaa mainos kannattaa näyttää.</p>
+    </section>
+
+    <section>
+      <h2>Mitä aineisto ei kerro</h2>
+      <p>Aineiston julkaisija ei kerro, mistä yrityksestä tai ajasta data on, eikä arvontaa voi varmistaa. Vertailuryhmän käyttäjätunnukset ovat omassa numerosarjassaan, ja ryhmissä on pieniä eroja mainosten määrässä ja ajankohdassa. Tulos pysyi lähes samana, 0,78–0,80 prosenttiyksikössä, kun nämä erot otettiin huomioon.</p>
+      <p>Aineistossa ei ole hintoja, katteita eikä tietoja asiakkaista. Siksi se ei kerro, millaisiin ihmisiin mainos tehosi.</p>
+    </section>
+
+    <section>
+      <h2>Toteutus</h2>
+      <p>Aiheen ja aineiston valitsin minä. Analyysin ja sivun toteutuksessa käytin Claude Codea. Tekniikkana olivat Python (pandas) ja JavaScript.</p>
+      <p>Aineisto: <a href="https://www.kaggle.com/datasets/faviovaz/marketing-ab-testing">Marketing A/B Testing</a>, Kaggle, lisenssi <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.fi">CC0</a>.</p>
+    </section>
+  </main>
+  <script>
+    (function () {
+      // Kokeen tulos: lisäostoja yhtä mainosnäyttöä kohti (arvio ja 95 %:n väli)
+      var NAYTTOJA = 24.823, EROT = [0.00769, 0.00595, 0.00943], OSTI = 0.02555;
+      var el = function (id) { return document.getElementById(id); };
+      var luku = function (x) { return Math.round(x).toLocaleString('fi-FI'); };
+      var sata = function (x) { return luku(Math.round(x / 100) * 100); };
+      var euro = function (x) { return x.toLocaleString('fi-FI', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €'; };
+      function laske() {
+        var n = +el('naytot').value, hinta = +el('hinta').value, kate = +el('kate').value;
+        var lisa = EROT.map(function (e) { return n / NAYTTOJA * e; });
+        var raja = EROT.map(function (e) { return e / NAYTTOJA * 1000 * kate; });
+        var kulu = n / 1000 * hinta, tulos = lisa[0] * kate - kulu;
+        el('naytotArvo').textContent = luku(n);
+        el('hintaArvo').textContent = euro(hinta);
+        el('kateArvo').textContent = luku(kate) + ' €';
+        el('kulu').textContent = luku(kulu) + ' €';
+        el('lisa').textContent = luku(lisa[0]) + ' (' + luku(lisa[1]) + '–' + luku(lisa[2]) + ')';
+        el('tuotto').textContent = 'noin ' + sata(lisa[0] * kate) + ' €';
+        el('raja').textContent = euro(raja[0]) + ' (' + euro(raja[1]) + ' – ' + euro(raja[2]) + ')';
+        el('paatos').textContent = hinta < raja[1] ? 'Kannattaa: voittoa noin ' + sata(tulos) + ' €'
+          : hinta > raja[2] ? 'Ei kannata: tappiota noin ' + sata(-tulos) + ' €'
+          : 'Epävarmaa: tulos on lähellä nollaa';
+        var kaikki = n / NAYTTOJA * OSTI * kate - kulu;
+        el('harha').textContent = 'Jos kaikki ostot laskettaisiin mainoksen ansioksi, tulos näyttäisi olevan noin ' + sata(kaikki) + ' €.';
+      }
+      ['naytot', 'hinta', 'kate'].forEach(function (id) { el(id).addEventListener('input', laske); });
+      laske();
+    })();
+  </script>
+</body>
+</html>
