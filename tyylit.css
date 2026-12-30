@@ -100,7 +100,7 @@ h2 { font-size: 1.75rem; font-weight: 700; }
   display: grid;
   grid-template-columns: 3fr 2fr;
   gap: clamp(1.5rem, 4vw, 4rem);
-  align-items: center;
+  align-items: start;
   margin-top: 2rem;
 }
 .tyo + .tyo { margin-top: clamp(3rem, 7vw, 5.5rem); }
