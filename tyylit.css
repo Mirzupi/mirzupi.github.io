@@ -105,7 +105,35 @@ h2 { font-size: 1.75rem; font-weight: 700; }
 }
 .tyo + .tyo { margin-top: clamp(3rem, 7vw, 5.5rem); }
 .kuva { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
-img.kuva { height: auto; border: 1px solid var(--pinta); }
+img.kuva, video.kuva { height: auto; border: 1px solid var(--pinta); }
+.klippi { display: grid; margin: 0; }
+.klippi .kuva { grid-area: 1 / 1; }
+.toista {
+  grid-area: 1 / 1;
+  place-self: end start;
+  margin: 1rem;
+  padding: 0.7rem 1.3rem 0.7rem 1.1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--korostus);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.toista[hidden] { display: none; }
+.toista::before {
+  content: "";
+  display: inline-block;
+  width: 0.7em;
+  height: 0.8em;
+  margin-right: 0.6em;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.toista:hover { background: var(--teksti); }
+.toista:focus-visible { outline: 3px solid var(--teksti); outline-offset: 3px; }
+.klippi figcaption { margin-top: 0.6rem; color: var(--himmea); font-size: 1rem; }
 
 .tiedot h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); font-weight: 700; }
 .tiedot p { margin-top: 0.9rem; }
@@ -143,6 +171,7 @@ img.kuva { height: auto; border: 1px solid var(--pinta); }
   .tyo, .palstat { grid-template-columns: 1fr; }
   .profiilikuva, .kaavio { grid-area: auto; }
   .kaavio { margin-top: 3rem; }
+  .toista { margin: 0.6rem; padding: 0.45rem 1rem 0.45rem 0.85rem; font-size: 1rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

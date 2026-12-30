@@ -6,7 +6,7 @@
   <title>Mirva | Data ja tekoäly</title>
   <meta name="description" content="Mirvan portfolio: data-analytiikan ja tekoälyn työnäytteitä">
   <!-- Kasvata v-numeroa, kun muutat tyylejä: silloin selaimet hakevat uuden version -->
-  <link rel="stylesheet" href="tyylit.css?v=17">
+  <link rel="stylesheet" href="tyylit.css?v=18">
 </head>
 <body>
   <a class="ohita" href="#sisalto">Siirry sisältöön</a>
@@ -96,13 +96,20 @@
       <p>Syksyllä 2026 olen opiskellut lisää syväoppimista, data-alustoja, suurten tietomäärien analytiikkaa ja verkkosovellusten kehitystä.</p>
     </section>
 
-    <!-- TYÖNÄYTTEET: kopioi article-osa, kun haluat lisätä työn, ja laita sen kuva kuvat-kansioon -->
+    <!-- TYÖNÄYTTEET: kopioi article-osa, kun haluat lisätä työn, ja laita sen kuva tai klippi kuvat-kansioon -->
     <section id="tyot" class="tyot">
       <h2>Työnäytteet</h2>
 
       <article class="tyo">
-        <img class="kuva" src="kuvat/kosmetiikkaseula.png" width="1485" height="990"
-             alt="Kosmetiikkaseulan analyysi raskausprofiililla: 78 pistettä, arvio kohtuullinen ja varoitus retinolista">
+        <figure class="klippi">
+          <video class="kuva" controls muted playsinline preload="none" width="1080" height="720"
+                 poster="kuvat/kosmetiikkaseula-klippi.jpg"
+                 aria-label="Klippi Kosmetiikkaseulasta: valitaan raskausprofiili, kirjoitetaan ainesosaluettelo ja saadaan 79 pistettä, arvio kohtuullinen ja varoitus retinolista">
+            <source src="kuvat/kosmetiikkaseula-klippi.mp4" type="video/mp4">
+          </video>
+          <button class="toista" type="button" hidden>Katso klippi</button>
+          <figcaption>Sovellus käytössä noin 10 sekunnissa, ei ääntä</figcaption>
+        </figure>
         <div class="tiedot">
           <h3>Kosmetiikkaseula</h3>
           <p>Verkkosovellus, joka lukee kosmetiikkatuotteen ainesosaluettelon ja kertoo selkokielellä, sopiiko tuote esimerkiksi allergikolle tai raskaana olevalle.</p>
@@ -129,5 +136,21 @@
     </section>
 
   </main>
+
+  <!-- Klippien toistopainike: ilman tätä klipit toimivat selaimen omilla säätimillä -->
+  <script>
+    document.querySelectorAll('.klippi').forEach(function (klippi) {
+      var video = klippi.querySelector('video');
+      var nappi = klippi.querySelector('.toista');
+      video.controls = false;
+      nappi.hidden = false;
+      nappi.addEventListener('click', function () {
+        nappi.hidden = true;
+        video.controls = true;
+        video.focus();
+        video.play();
+      });
+    });
+  </script>
 </body>
 </html>
