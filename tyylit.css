@@ -68,14 +68,30 @@ a:focus-visible { outline: 3px solid var(--korostus); outline-offset: 4px; }
 
 .opinnot { padding: 0 var(--reuna) clamp(4rem, 8vw, 6.5rem); }
 .opinnot > p { max-width: 38em; margin-top: 1.25rem; }
-.taidot {
+/* Prosessikaavio: nuolen muotoiset laatikot, joiden järjestys etenee oikealle */
+.prosessi {
+  --karki: 1.75rem;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
-  gap: 2rem clamp(2rem, 4vw, 4rem);
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem 0;
   margin: 2rem 0;
+  padding: 0;
+  list-style: none;
 }
-.taidot h3 { font-size: 1.125rem; font-weight: 700; }
-.taidot p { margin-top: 0.35rem; }
+.prosessi li {
+  margin-right: calc(0.6rem - var(--karki));
+  padding: 1.5rem calc(var(--karki) + 0.9rem) 1.6rem calc(var(--karki) + 1.1rem);
+  clip-path: polygon(0 0, calc(100% - var(--karki)) 0, 100% 50%, calc(100% - var(--karki)) 100%, 0 100%, var(--karki) 50%);
+}
+.prosessi li:nth-child(3n) { margin-right: 0; }
+.prosessi li:nth-child(1) { background: #cfdff5; }
+.prosessi li:nth-child(2) { background: #dcd5f3; }
+.prosessi li:nth-child(3) { background: #f5d3dd; }
+.prosessi li:nth-child(4) { background: #fadfb8; }
+.prosessi li:nth-child(5) { background: #e6ebb0; }
+.prosessi li:nth-child(6) { background: #c4e6d5; }
+.prosessi h3 { font-size: 1.125rem; font-weight: 700; }
+.prosessi p { margin-top: 0.5rem; font-size: 1rem; line-height: 1.5; }
 
 .tyot { padding: 0 var(--reuna) clamp(4rem, 9vw, 7rem); }
 h2 { font-size: 1.75rem; font-weight: 700; }
@@ -105,6 +121,23 @@ img.kuva { height: auto; border: 1px solid var(--pinta); }
 }
 .yhteys p { max-width: 30em; margin-top: 1.25rem; font-size: 1.35rem; }
 .yhteys a:focus-visible { outline-color: #ffffff; }
+
+/* Leveällä näytöllä kaikki kuusi laatikkoa samalla rivillä */
+@media (min-width: 116rem) {
+  .prosessi { grid-template-columns: repeat(6, 1fr); }
+  .prosessi li:nth-child(3) { margin-right: calc(0.6rem - var(--karki)); }
+}
+
+/* Kapealla näytöllä laatikot allekkain ja nuolet alaspäin */
+@media (max-width: 60rem) {
+  .prosessi { --karki: 1.25rem; grid-template-columns: 1fr; gap: 0; }
+  .prosessi li, .prosessi li:nth-child(3n) {
+    margin: 0 0 calc(0.5rem - var(--karki));
+    padding: calc(var(--karki) + 1rem) 1.25rem calc(var(--karki) + 0.9rem);
+    clip-path: polygon(0 0, 50% var(--karki), 100% 0, 100% calc(100% - var(--karki)), 50% 100%, 0 calc(100% - var(--karki)));
+  }
+  .prosessi li:last-child { margin-bottom: 0; }
+}
 
 @media (max-width: 46rem) {
   .tyo, .palstat { grid-template-columns: 1fr; }
