@@ -172,6 +172,19 @@ img.kuva, video.kuva { height: auto; border: 1px solid var(--pinta); }
 .pylvaat i { height: 0.95rem; background: linear-gradient(var(--korostus), var(--korostus)) no-repeat 0 / var(--osuus) 100%; }
 .pylvaat b { font-weight: 600; text-align: right; }
 
+.pylvaat .vertailu i { background-image: linear-gradient(#8fa5a7, #8fa5a7); }
+
+/* Mainoskokeen laskuri */
+.laskuri { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem clamp(2rem, 4vw, 4rem); max-width: 72rem; margin-top: 2rem; padding: clamp(1.25rem, 3vw, 2.25rem); background: var(--pinta); }
+.syotteet label { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; }
+.syotteet output { font-weight: 700; }
+.syotteet input { width: 100%; height: 2rem; margin: 0.2rem 0 1.4rem; accent-color: var(--korostus); }
+.syotteet input:focus-visible { outline: 3px solid var(--korostus); outline-offset: 2px; }
+.tulos dl { margin: 1rem 0 0; }
+.tulos dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; padding: 0.45rem 0; border-bottom: 1px solid #c5d3d2; }
+.tulos dd { font-weight: 600; }
+.tapaus .tulos .paatos { margin: 0; font-size: 1.5rem; font-weight: 700; line-height: 1.25; }
+
 /* Ostopolut taulukkona, puhelimella ryhmä kerrallaan */
 .polku { width: 100%; margin-top: 2rem; border-collapse: collapse; font-size: 1rem; line-height: 1.45; }
 .polku th, .polku td { width: 21%; padding: 0.9rem 1rem 0.9rem 0; border-bottom: 1px solid #c5d3d2; text-align: left; vertical-align: top; }
@@ -200,7 +213,7 @@ img.kuva, video.kuva { height: auto; border: 1px solid var(--pinta); }
 }
 
 @media (max-width: 46rem) {
-  .tyo, .palstat { grid-template-columns: 1fr; }
+  .tyo, .palstat, .laskuri { grid-template-columns: 1fr; }
   .profiilikuva, .kaavio { grid-area: auto; }
   .kaavio { margin-top: 3rem; }
   .toista { margin: 0.6rem; padding: 0.45rem 1rem 0.45rem 0.85rem; font-size: 1rem; }

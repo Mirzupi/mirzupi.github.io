@@ -6,7 +6,7 @@
   <title>Mirva | Data ja tekoäly</title>
   <meta name="description" content="Mirvan portfolio: data-analytiikan ja tekoälyn työnäytteitä">
   <!-- Kasvata v-numeroa, kun muutat tyylejä: silloin selaimet hakevat uuden version -->
-  <link rel="stylesheet" href="tyylit.css?v=23">
+  <link rel="stylesheet" href="tyylit.css?v=24">
 </head>
 <body>
   <a class="ohita" href="#sisalto">Siirry sisältöön</a>
@@ -158,6 +158,35 @@
           <p class="linkit">
             <a href="ostopolut.html">Katso työnäyte</a>
             <a href="https://github.com/Mirzupi/verkkokaupan-asiakasryhmat">Katso koodi</a>
+          </p>
+        </div>
+      </article>
+      <article class="tyo">
+        <figure class="klippi">
+          <video class="kuva" controls muted playsinline preload="none" width="1080" height="720"
+                 poster="kuvat/mainoskoe-klippi.jpg"
+                 aria-label="Klippi mainoskokeesta: mainoksen nähneistä osti 2,55 % ja tiedotteen nähneistä 1,79 %, noin 4 300 ostajaa 14 423:sta osti mainoksen ansiosta, ja laskuri näyttää, millä hinnalla mainos muuttuu kannattamattomaksi">
+            <source src="kuvat/mainoskoe-klippi.mp4" type="video/mp4">
+          </video>
+          <button class="toista" type="button" hidden>Katso klippi</button>
+          <figcaption>Kokeen tulos ja laskuri 28 sekunnissa, ei ääntä</figcaption>
+        </figure>
+        <div class="tiedot">
+          <h3>Toiko mainos lisää ostoja?</h3>
+          <dl>
+            <dt>Mitä tehtiin</dt>
+            <dd>588&nbsp;101 käyttäjän mainoskokeesta laskettiin, kuinka moni osti mainoksen ansiosta. Tuloksesta tehtiin laskuri mainosbudjetin suunnitteluun.</dd>
+            <dt>Miksi</dt>
+            <dd>Jos kaikki mainoksen nähneet ostajat lasketaan mainoksen ansioksi, sen hyöty näyttää liian suurelta ja mainonnasta maksetaan liikaa.</dd>
+            <dt>Tulokset</dt>
+            <dd>Mainos toi noin 4&nbsp;300 ostajaa. Loput noin 10&nbsp;100 mainoksen nähnyttä ostajaa olisivat ostaneet muutenkin.</dd>
+            <dt>Oma osuuteni</dt>
+            <dd>Valitsin aiheen ja aineiston. Toteutuksessa käytin Claude Codea.</dd>
+            <dt>Tekniikka</dt>
+            <dd>Python (pandas) ja JavaScript</dd>
+          </dl>
+          <p class="linkit">
+            <a href="mainoskoe.html">Katso työnäyte ja laskuri</a>
           </p>
         </div>
       </article>
