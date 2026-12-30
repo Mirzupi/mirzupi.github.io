@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Asiakasryhmät ja ostopolut | Mirva</title>
   <meta name="description" content="Työnäyte: verkkokaupan asiakkaat ryhmiteltynä ja ostopolku jokaiselle ryhmälle">
-  <link rel="stylesheet" href="tyylit.css?v=19">
+  <link rel="stylesheet" href="tyylit.css?v=20">
 </head>
 <body>
   <a class="ohita" href="#sisalto">Siirry sisältöön</a>
@@ -58,6 +58,20 @@
     </div>
       </div>
       <p>Uudelleenosto on testi: ryhmät tehtiin 9.6.2011 asti kertyneillä tiedoilla, ja sen jälkeen katsottiin, kuka osti seuraavan puolen vuoden aikana. Ryhmä siis kertoo jotain myös tulevasta.</p>
+    </section>
+
+    <section>
+      <h2>Näin koneoppiminen löysi ryhmät</h2>
+      <p>Malli (k-means) ei tiennyt ryhmistä mitään etukäteen. Se vertaili asiakkaita kolmen mitan perusteella ja kokosi samalla tavalla ostavat yhteen. Klipissä näkyy malli työssään oikealla aineistolla.</p>
+      <figure class="klippi">
+        <video class="kuva" controls muted playsinline preload="none" width="1080" height="720"
+               poster="kuvat/ryhmittely-klippi.jpg"
+               aria-label="Klippi ryhmittelyn vaiheista: myyntirivit siivotaan, jokaisesta asiakkaasta lasketaan kolme mittaa, k-means-malli etsii viisi ryhmää, ryhmät nimetään ja ne testataan tulevilla ostoilla">
+          <source src="kuvat/ryhmittely-klippi.mp4" type="video/mp4">
+        </video>
+        <button class="toista" type="button" hidden>Katso klippi</button>
+        <figcaption>Ryhmittelyn vaiheet 39 sekunnissa, ei ääntä</figcaption>
+      </figure>
     </section>
 
     <section>
@@ -160,5 +174,20 @@
       <p>Aineisto: <a href="https://archive.ics.uci.edu/dataset/502/online+retail+ii">Online Retail II</a>, UCI Machine Learning Repository, lisenssi <a href="https://creativecommons.org/licenses/by/4.0/deed.fi">CC BY 4.0</a>. Aineistosta poistettiin postikulut ja peruutetut ostot.</p>
     </section>
   </main>
+  <!-- Klippien toistopainike: ilman tätä klipit toimivat selaimen omilla säätimillä -->
+  <script>
+    document.querySelectorAll('.klippi').forEach(function (klippi) {
+      var video = klippi.querySelector('video');
+      var nappi = klippi.querySelector('.toista');
+      video.controls = false;
+      nappi.hidden = false;
+      nappi.addEventListener('click', function () {
+        nappi.hidden = true;
+        video.controls = true;
+        video.focus();
+        video.play();
+      });
+    });
+  </script>
 </body>
 </html>
